@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tripadvisor clone - discover hotels, restaurants, things to do, flights and holiday rentals.">
+    <title>Tripadvisor | Where to?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================================
+         HEADER / NAVIGATION BAR
+         ============================================ -->
+    <header class="site-header">
+        <div class="header-inner container">
+
+            <!-- Logo -->
+            <a href="#" class="logo" aria-label="Tripadvisor home">
+                <span class="logo-icon" aria-hidden="true">
+                    <span class="owl-eye"></span>
+                    <span class="owl-eye"></span>
+                </span>
+                <span class="logo-text">Trip<strong>advisor</strong></span>
+            </a>
+
+            <!-- Mobile menu toggle (CSS-only) -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Navigation -->
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="#">Discover</a></li>
+                    <li><a href="#">Trips</a></li>
+                    <li><a href="#">Review</a></li>
+                    <li><a href="#">More</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="icon-btn" type="button" aria-label="Search">
+                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                            <path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                        </svg>
+                    </button>
+
+                    <button class="icon-btn profile-btn" type="button" aria-label="User profile">
+                        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                            <path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                    </button>
+
+                    <a href="#" class="btn btn-outline">Sign in</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ============================================
+             B. HERO SECTION
+             ============================================ -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-content container">
+                <h1 id="hero-title" class="hero-title">Where to?</h1>
+                <p class="hero-subtitle">Find hotels, restaurants, attractions and flights for every trip.</p>
+
+                <div class="search-box">
+                    <!-- Search category tabs -->
+                    <ul class="search-tabs" role="tablist">
+                        <li><button class="search-tab active" type="button" role="tab" aria-selected="true">Search All</button></li>
+                        <li><button class="search-tab" type="button" role="tab" aria-selected="false">Hotels</button></li>
+                        <li><button class="search-tab" type="button" role="tab" aria-selected="false">Things to Do</button></li>
+                        <li><button class="search-tab" type="button" role="tab" aria-selected="false">Restaurants</button></li>
+                        <li><button class="search-tab" type="button" role="tab" aria-selected="false">Flights</button></li>
+                    </ul>
+
+                    <!-- Search input row -->
+                    <form class="search-form" action="#" method="get" role="search">
+                        <label for="search-input" class="visually-hidden">Search destinations, hotels or attractions</label>
+                        <div class="search-input-wrap">
+                            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" class="search-input-icon">
+                                <path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+                            </svg>
+                            <input type="text" id="search-input" class="search-input" placeholder="Search destinations, hotels, restaurants...">
+                        </div>
+                        <button type="submit" class="btn btn-primary search-btn">Search</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             C. CATEGORY SECTION
+             ============================================ -->
+        <section class="section categories" aria-labelledby="categories-title">
+            <div class="container">
+                <h2 id="categories-title" class="section-title">Explore by category</h2>
+
+                <div class="category-list">
+                    <a href="#" class="category-card fade-in">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80" alt="Luxury hotel swimming pool at dusk">
+                        </div>
+                        <h3 class="card-title">Hotels</h3>
+                    </a>
+
+                    <a href="#" class="category-card fade-in">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Elegant restaurant table set for dinner">
+                        </div>
+                        <h3 class="card-title">Restaurants</h3>
+                    </a>
+
+                    <a href="#" class="category-card fade-in">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=600&q=80" alt="Tourists exploring a historic city street">
+                        </div>
+                        <h3 class="card-title">Things to Do</h3>
+                    </a>
+
+                    <a href="#" class="category-card fade-in">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=600&q=80" alt="Commercial airplane flying above clouds">
+                        </div>
+                        <h3 class="card-title">Flights</h3>
+                    </a>
+
+                    <a href="#" class="category-card fade-in">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=80" alt="Cozy holiday rental apartment interior">
+                        </div>
+                        <h3 class="card-title">Holiday Rentals</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             D. POPULAR DESTINATIONS SECTION
+             ============================================ -->
+        <section class="section destinations" aria-labelledby="destinations-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="destinations-title" class="section-title">Popular destinations</h2>
+                    <a href="#" class="section-link">See all destinations &rarr;</a>
+                </div>
+
+                <div class="destination-list">
+                    <article class="destination-card fade-in">
+                        <a href="#" class="card-link">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=700&q=80" alt="Eiffel Tower in Paris, France">
+                                <span class="card-badge">Top pick</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">Paris, France</h3>
+                                <p class="card-desc">Iconic landmarks, world-class museums and charming cafés along the Seine.</p>
+                                <div class="rating">
+                                    <span class="stars" aria-label="Rated 4.5 out of 5">★★★★★</span>
+                                    <span class="rating-count">4.5 (12,480 reviews)</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="destination-card fade-in">
+                        <a href="#" class="card-link">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=700&q=80" alt="Big Ben and Houses of Parliament in London, England">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">London, England</h3>
+                                <p class="card-desc">Royal palaces, historic bridges and some of the best theatre in the world.</p>
+                                <div class="rating">
+                                    <span class="stars" aria-label="Rated 4.5 out of 5">★★★★★</span>
+                                    <span class="rating-count">4.5 (18,910 reviews)</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="destination-card fade-in">
+                        <a href="#" class="card-link">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1480796927426-f609979314bd?auto=format&fit=crop&w=700&q=80" alt="Tokyo city skyline with illuminated buildings at night">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">Tokyo, Japan</h3>
+                                <p class="card-desc">A blend of neon nightlife, ancient temples and unmatched street food.</p>
+                                <div class="rating">
+                                    <span class="stars" aria-label="Rated 5 out of 5">★★★★★</span>
+                                    <span class="rating-count">5.0 (21,030 reviews)</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="destination-card fade-in">
+                        <a href="#" class="card-link">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=700&q=80" alt="Tropical beach with palm trees in Bali, Indonesia">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">Bali, Indonesia</h3>
+                                <p class="card-desc">Lush rice terraces, surf-friendly beaches and peaceful wellness retreats.</p>
+                                <div class="rating">
+                                    <span class="stars" aria-label="Rated 4.5 out of 5">★★★★★</span>
+                                    <span class="rating-count">4.5 (15,620 reviews)</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             E. RECOMMENDED PLACES SECTION
+             ============================================ -->
+        <section class="section recommended" aria-labelledby="recommended-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="recommended-title" class="section-title">Recommended places to visit</h2>
+                    <a href="#" class="section-link">View more &rarr;</a>
+                </div>
+
+                <div class="place-list">
+                    <article class="place-card fade-in">
+                        <a href="#" class="card-link">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=600&q=80" alt="Modern hotel exterior with glass facade">
+                                <span class="card-type">Hotel</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">The Grand Meridian</h3>
+                                <p class="card-desc">Boutique stay with rooftop views and an award-winning spa.</p>
+                                <div class="rating">
+                                    <span class="stars" aria-label="Rated 4 out of 5">★★★★☆</span>
+                                    <span class="rating-count">1,204 reviews</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="place-card fade-in">
+                        <a href="#" class="card-link">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="Plated gourmet dish served in a fine dining restaurant">
+                                <span class="card-type">Restaurant</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">Saffron &amp; Stone</h3>
+                                <p class="card-desc">Contemporary fine dining with seasonal menus and a curated wine list.</p>
+                                <div class="rating">
+                                    <span class="stars" aria-label="Rated 4.5 out of 5">★★★★★</span>
+                                    <span class="rating-count">860 reviews</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="place-card fade-in">
+                        <a href="#" class="card-link">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1539650116574-8efeb43e2750?auto=format&fit=crop&w=600&q=80" alt="Ancient stone monument at sunrise, a popular tourist attraction">
+                                <span class="card-type">Attraction</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">Old Heritage Fort</h3>
+                                <p class="card-desc">Centuries-old ramparts with panoramic views and guided walking tours.</p>
+                                <div class="rating">
+                                    <span class="stars" aria-label="Rated 4.5 out of 5">★★★★★</span>
+                                    <span class="rating-count">3,412 reviews</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="place-card fade-in">
+                        <a href="#" class="card-link">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=600&q=80" alt="Sunny seaside resort with sun loungers by the pool">
+                                <span class="card-type">Resort</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">Azure Bay Resort</h3>
+                                <p class="card-desc">Beachfront rooms, infinity pools and direct access to the coastline.</p>
+                                <div class="rating">
+                                    <span class="stars" aria-label="Rated 4 out of 5">★★★★☆</span>
+                                    <span class="rating-count">2,077 reviews</span>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             F. EXPLORE MORE SECTION
+             ============================================ -->
+        <section class="section explore" aria-labelledby="explore-title">
+            <div class="container">
+                <h2 id="explore-title" class="section-title">Explore more</h2>
+                <p class="section-subtitle">Travel inspiration for your next adventure.</p>
+
+                <div class="explore-list">
+                    <article class="explore-card fade-in">
+                        <a href="#" class="card-link">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=700&q=80" alt="Scenic mountain lake surrounded by pine forest">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">Mountain Escapes</h3>
+                                <p class="card-desc">Cabins, hiking trails and lakeside retreats for a quiet getaway.</p>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="explore-card fade-in">
+                        <a href="#" class="card-link">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=700&q=80" alt="Venice canal with gondolas and historic buildings">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">Romantic Getaways</h3>
+                                <p class="card-desc">Charming cities, candlelit dinners and unforgettable sunsets.</p>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="explore-card fade-in">
+                        <a href="#" class="card-link">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=700&q=80" alt="Hikers on a scenic trail overlooking a valley">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title">Adventure Trips</h3>
+                                <p class="card-desc">Trekking, rafting and outdoor experiences for thrill seekers.</p>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================
+         G. FOOTER
+         ============================================ -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+
+            <div class="footer-col">
+                <h4 class="footer-title">About Tripadvisor</h4>
+                <ul class="footer-links">
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Investor relations</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Explore</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Hotels</a></li>
+                    <li><a href="#">Restaurants</a></li>
+                    <li><a href="#">Things to Do</a></li>
+                    <li><a href="#">Flights</a></li>
+                    <li><a href="#">Holiday Rentals</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Get the App</h4>
+                <p class="footer-text">Plan your trip on the go with our mobile app.</p>
+                <div class="app-buttons">
+                    <a href="#" class="btn btn-store">App Store</a>
+                    <a href="#" class="btn btn-store">Google Play</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Contact Us</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                </ul>
+                <div class="social-icons">
+                    <a href="#" class="social-icon" aria-label="Facebook">f</a>
+                    <a href="#" class="social-icon" aria-label="Instagram">ig</a>
+                    <a href="#" class="social-icon" aria-label="X (Twitter)">x</a>
+                    <a href="#" class="social-icon" aria-label="YouTube">yt</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 Tripadvisor Clone. All rights reserved.</p>
+                <p><a href="#">Privacy Policy</a> &middot; <a href="#">Terms</a> &middot; <a href="#">Sitemap</a></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
